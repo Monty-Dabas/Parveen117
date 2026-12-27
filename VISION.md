@@ -1,10 +1,12 @@
-# SELECTRIX PRIVATE LIMITED — VISION
+# CELEXTRIX PRIVATE LIMITED — VISION
 
-## A civilization beyond the seam
+## A coherence-based civilization — beyond the seam
 
 *Four cinematic journeys into the future of humanity · 27 December 2026*
 
-**Our dream:** a world in which mathematics, physics and technology speak a common foundational language; trust is verifiable; intelligence understands its own limits; knowledge travels with evidence; and ordinary people can participate in discovery and invention.
+**Our central vision: build a coherence-based civilization — where matter, energy, knowledge, intelligence and trust evolve together, without losing the relationships that make them meaningful.**
+
+Our dream is a world in which mathematics, physics and technology speak a common foundational language; trust is verifiable; intelligence understands its own limits; knowledge travels with evidence; and ordinary people can participate in discovery and invention. Coherence here is the organizing vision: compatibility of relations across change, not uniformity of people, ideas or systems. A coherent civilization can preserve identities and evidence, recognize contradictions and limitations, and coordinate different capabilities without erasing their diversity.
 
 This is the long-horizon company vision, told through 27 cinematic scenes across four imagined eras. It is deliberately imaginative: the films suppose future discoveries, successful independent validation and engineering capabilities beyond what exists today. The dates are settings, not delivery forecasts. The scenes are not claims that these physical capabilities or products have already been demonstrated.
 
@@ -349,13 +351,30 @@ The Kardashev scale measures civilizations by energy use. This cinematic vision 
 
 The last categories are the company's aspirational language, not established scientific classifications.
 
-## The promise
+## The promise — coherence, not uniformity
 
 The goal is not simply a faster computer, a better AI, a more efficient energy device, a different internet or a new mathematical system. It is the possibility of a civilization where discovery, engineering and verification reinforce each other; where trustworthy information empowers ordinary people; where different disciplines can cooperate through a shared language; and where no single institution has a monopoly on the ability to ask profound questions.
 
 We imagine technology that recognizes its own limitations, environments that respond intelligently to human needs, knowledge that remains verifiable as it changes form, and scientific frontiers that invite future generations to explore.
 
-**The dream is not to make humanity all-knowing. The dream is to expand humanity's capacity to discover.**
+**Our dream is a coherence-based civilization: not a humanity that knows everything, but a humanity whose knowledge, technology and institutions can remain coherent as they change — expanding every person's capacity to discover.**
+
+## From the existing framework to the cinematic vision
+
+These scenes reflect the existing scope of the Recognition Kernel Framework: they take its mathematical and technological themes into imagined civilizational settings, rather than introduce an unrelated collection of futuristic inventions. Each connection below is a direction of inspiration, not a claim that the imagined capability has been physically realized.
+
+| Existing framework theme | Reflection in the coherence-based civilization |
+| --- | --- |
+| Recognition, cuts, retained relations and EMK geometry | Different views of nature coordinated through a common relational language; adaptive systems and materials |
+| IEL, Covariant IEL and verifiable transformations | Evidence travels across changes of representation, identities remain checkable, and contradictions can be recognized |
+| Spectral blindness, recognition and AI verification | Intelligence makes its observational limitations visible instead of concealing them |
+| Relational and quantum computation | Different computational representations cooperate within a shared evidence-preserving architecture |
+| SETU and Relational Internet | Communication carries identity, evidence and transformation history rather than merely moving data |
+| Energy, material response and physics derivations | Coordinated resources, responsive structures and the exploration of new physical engineering frontiers |
+| Seam crossing and the Lambda tower | The speculative frontier of transitions between layers, transformation covariance and new ways of representing complexity |
+| Human philosophy, education and art | Coherence without compulsory agreement: diverse perspectives, creativity and wisdom can coexist |
+
+The four eras progressively imagine coherence in trust and knowledge, everyday infrastructure, planetary civilization, and eventually in physically accessible transformations of reality. This is a single company vision, not four unrelated futures.
 
 ## Explore the present foundations
 
