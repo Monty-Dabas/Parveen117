@@ -10,6 +10,53 @@ Our dream is a world in which mathematics, physics and technology speak a common
 
 The company vision is an extension of the framework's existing scope, not a substitute for its published work. **The starting point today is a mathematical architecture with scoped derivations and reproducible certificates, documented physical models and measured-data studies, and working software for verifiable trust.** Our technology outlook translates these foundations into intended human and industrial outcomes. The scope spans near-term applications of existing software and long-term opportunities requiring further mathematical, experimental and engineering advances.
 
+## From independent validation to a practical vision
+
+**One foundation. One shared Recognition Kernel Engine. Many domain representations. Independent verification.**
+
+Celextrix is building a foundation-driven technology programme: a common mathematical recognition architecture and its executable engine, with domain-specific representations for mathematics, physics, AI, quantum computing, sensors and IoT, information integrity, materials and energy. Each representation supplies its own valid equations, calibrated observations and independent test criteria. This is a shared architecture, not a claim that every natural law is derived, every domain is fully integrated, or every application already works in the field.
+
+**The vision is now an executable research and engineering programme, not only a conceptual picture of the future.** Independent researchers can download the public SDK, run the exact mathematical predictions, reproduce the documented checks, and perform their own experiments with independent equipment or data. They can publish confirming results, counterexamples and inconclusive outcomes without relying on the company's own interpretation. The objective is to make the foundational claims independently challengeable and the practical opportunities measurable.
+
+### What can be independently tested today? (2 January 2027)
+
+**[Download the CI-verified SDK source, including CRP-1](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/archive/c73b8250b6248bd507136eca6628be479bbf21fb.zip)** · [Exact merged revision](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/tree/c73b8250b6248bd507136eca6628be479bbf21fb) · [Run and build the SDK](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/c73b8250b6248bd507136eca6628be479bbf21fb/sdk/README.md).
+
+| Working capability | Source-grounded result |
+| --- | --- |
+| Shared recognition SDK | [PR #72](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/pull/72), merged after 32/32 workflow checks. Existing typed observation readout, evidence selection and refusal are exposed through a public interface. |
+| Physics | [PR #78](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/pull/78), merged after 32/32 workflows. [13 executable equation examples](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/c73b8250b6248bd507136eca6628be479bbf21fb/sdk/PHYSICS_EXAMPLES.md), including special/general relativity, Maxwell equations, thermodynamic relations, field models and resistor networks. Each has a declared scope and an adverse control. |
+| Theorem-to-measurement mapping | [CRM-1, PR #79](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/pull/79), merged after 32/32 workflows. [23 declared representation bridges](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/c73b8250b6248bd507136eca6628be479bbf21fb/sdk/REPRESENTATION_MAPPING.md) across 17 implementation/evidence repositories, with observation sufficiency, conditional held-out prediction and comparison methods. |
+| Cross-representation prediction | [CRP-1, PR #81](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/pull/81), merged after 32/32 workflows; [written theorem and locked predictions](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/c73b8250b6248bd507136eca6628be479bbf21fb/sdk/CROSS_REPRESENTATION_PREDICTION.md). 17 proposed domain protocols, 170/170 consistent synthetic comparisons, 17/17 deliberate directional falsifiers detected, and direct existing IoT instrument replay. The full SDK suite passed 33/33 tests in normal and optimized Python and was replayed from an isolated local wheel. |
+
+For example, the CRP-1 theorem predicts that two admissible labeled observations can exchange while preserving their sum and reversing their signed difference. A sum-only observer cannot distinguish the two states; a separately obtained labeled observation repairs that particular blindness. The same scoped mathematical distinction can be tested with sensor readings, current measurements, quantum observables, evidence slots and retained record quantities. The published predictions are content-committed before comparison. The numerical fixtures are synthetic/conditional, not new measurements or a claim of universal exchange symmetry in nature. This is an actionable way to assess a common mathematical structure across domains.
+
+```sh
+git clone https://github.com/Monty-Dabas/Recognition-Kernel-Framework.git
+cd Recognition-Kernel-Framework
+git checkout --detach c73b8250b6248bd507136eca6628be479bbf21fb
+python3.12 -B -m unittest discover -s sdk -p 'test_*.py'
+python3.12 -B -m recognition_sdk.physics_examples
+python3.12 -B -m recognition_sdk.representation_mapping --demo
+python3.12 -B -m recognition_sdk.cross_representation_prediction --predict > prediction.json
+```
+
+The source is a buildable review SDK rather than a published PyPI package. Run without private data or proprietary runtime services. For independent experimental work, follow the linked guides: retain the predictions before measurement, record assumptions, calibration, units and uncertainty, use matched conventional comparators, and report the complete result through [GitHub Issues](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/issues) or an independently published report.
+
+### Why independent validation makes the AI and company vision stronger
+
+The common engine's aim is to recognize which relations matter, determine when available information is sufficient, identify missing distinctions, and preserve evidence across transformations. In AI, that makes a concrete research direction possible: intelligence that can distinguish a supported answer from an unrecognized or underdetermined one, acquire evidence when needed, and keep the reasoning record independently checkable. The current typed evidence-planning and release-gate implementations already provide bounded software entry points. Successful independent tests in physical and digital representations would increase confidence in the **shared recognition primitives** behind this vision; they would not by themselves demonstrate general AI accuracy, general intelligence or the viability of every future technology.
+
+| Practical direction | Independently checkable next milestone |
+| --- | --- |
+| Evidence-aware AI and agent systems | Reproduce typed evidence selection and refusal on unseen benchmark cases; measure false admissions, coverage, computational costs and matched baselines before extending to new AI tasks. |
+| Intelligent instrumentation and IoT | Reproduce the published recognition readouts with real calibrated sensors; compare signed changes, missing observations, error bounds and reliability against standard signal processing. |
+| Scientific discovery and experimental computing | Preregister predictions in a new physical representation, acquire held-out measurements independently, and disclose departures from conventional models as well as ties and failures. |
+| Quantum and relational computing | Reproduce exact ideal expectation/retained-memory tasks; advance to independently measured hardware trials where a distinct advantage is hypothesized. |
+| Verifiable information and trustworthy services | Replay IEL and typed evidence checks on independently sourced records and adversarial inputs; qualify authentication, privacy, security and deployment for each use. |
+
+**Practical doability is established in stages.** The working software, exact fixtures and public test protocols can be executed today. The next steps are independent replication, measured domain validation, matched performance comparisons and engineering pilots. Seemingly distant capabilities become credible development objectives when these successive gates are met; physical mechanisms requiring new theory or experiments remain frontier research rather than assured deliverables. External experimental validation is invited and enabled; no claim is made that every protocol has already been independently reproduced. Existing licences, notices and evidence boundaries remain unchanged.
+
 ## Working foundations today
 
 **Start with what already works.** The following are evidence-bearing entry points, not promises of future implementations.
@@ -57,7 +104,7 @@ For the full inventory, use the [public repository map](https://github.com/Parve
 
 ### From working foundations to civilization
 
-The intended path is concrete: **published derivation → executable certificate → independent reproduction and domain validation → engineering qualification → adoption at scale.** For already working software, independent verification and integration can proceed in parallel. For new physical mechanisms or incomplete theorems, successful experiments or additional proof are substantive scientific gates, not merely engineering delays. CI shows that defined checks passed at an identified revision; it does not alone prove all mathematics or physics. The vision below identifies the human and technological outcomes that motivate this work.
+The intended path is concrete: **published derivation → executable and predeclared prediction → independent reproduction and domain validation → engineering qualification → adoption at scale.** For already working software, independent verification and integration can proceed in parallel. For new physical mechanisms or incomplete theorems, successful experiments or additional proof are substantive scientific gates, not merely engineering delays. CI shows that defined checks passed at an identified revision; it does not alone prove all mathematics or physics. The vision below identifies the human and technological outcomes that motivate this work.
 
 ---
 
