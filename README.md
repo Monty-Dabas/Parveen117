@@ -1,5 +1,7 @@
 # The Recognition Kernel Framework
 
+<!-- latest-research-navigation:start -->
+
 <!-- shared-recognition-entry:start -->
 > **One framework, many representations — Programme navigation — overview of the mathematical foundations, central engine, domain representations and evidence.** This repository is a specialized route within the [Recognition Kernel Framework](https://github.com/Monty-Dabas/Recognition-Kernel-Framework), not a separate foundational theory.
 >
@@ -9,8 +11,6 @@
 <!-- shared-recognition-entry:end -->
 
 **Celextrix vision — from independently testable foundations to practical technology.** [One foundation, one shared engine, many representations: the company vision and validation-to-engineering roadmap](VISION.md#from-independent-validation-to-a-practical-vision). The merged public SDK provides 13 physics equation examples, a common theorem-to-observation mapping interface, and 17 predeclared cross-representation protocols. Researchers can download the [exact verified source](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/archive/c73b8250b6248bd507136eca6628be479bbf21fb.zip), run the tests and perform their own measurements. Successful independent reproduction and domain validation strengthen the shared foundations for AI, intelligent devices, quantum computing and trust infrastructure; current CI and synthetic results are not claims of completed external laboratory validation.
-
-<!-- latest-research-navigation:start -->
 
 ## Flagship applications — recognition before commitment
 
